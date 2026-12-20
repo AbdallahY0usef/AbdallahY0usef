@@ -12,8 +12,6 @@
 
 <p><strong>Senior BI &amp; Data Platform Specialist in Riyadh.</strong> Give me an unfamiliar platform, a broken pipeline, or a boardroom question nobody can answer yet — I learn it deep, build it end to end, reconcile it against the source, then teach the team to run it.</p>
 
-<p>🟢 <strong>Open to New Opportunities</strong></p>
-
 <p><a href="https://abdallahy0usef.github.io/"><strong>Get In Touch</strong></a> &nbsp;·&nbsp; <a href="https://abdallahy0usef.github.io/">See the proof ↓</a></p>
 
 <p>📍 Riyadh, Saudi Arabia &nbsp;·&nbsp; Government · Healthcare · Energy &nbsp;·&nbsp; Arabic / English / German (beginner)</p>
